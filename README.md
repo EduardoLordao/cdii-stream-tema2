@@ -10,7 +10,7 @@ STREAM? As propriedades teóricas do algoritmo se confirmam empiricamente?
 ### Integrantes
 | Nome | Matrícula |
 |---|---|
-| Felipe Moneda Giliol | 12321BSI256 |
+| Felipe Moneda Gilioli | 12321BSI256 |
 | Eduardo Lordão Oliveira | 12321BSI260 |
 | Isabelle Alves Florêncio | 12321BSI291 |
 | Poliana Rezende Chagas | 12321BSI271 |
