@@ -1,0 +1,15 @@
+{
+  "codigo_grupo": "G5",
+  "config": {
+    "CODIGO_GRUPO": "G5",
+    "SEMENTE": 1149715416,
+    "N_MAX_REAL": 100000,
+    "TAMANHO_JANELA": 2000,
+    "K_REAL": 7,
+    "N_SINT": 40000,
+    "K_SINT": 4,
+    "DRIFT_ABRUPTO_EM": 0.6
+  },
+  "real_covertype": "8fbbcc21f4e710de",
+  "sintetica": "2360df8bd29d3168"
+}

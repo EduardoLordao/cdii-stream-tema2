@@ -1,0 +1,7 @@
+base,métrica,acurácia 1-NN
+Covertype,euclidean,0.7882
+Covertype,manhattan,0.7894
+Covertype,cosine,0.7764
+Sintética,euclidean,0.531
+Sintética,manhattan,0.5314000000000001
+Sintética,cosine,0.461

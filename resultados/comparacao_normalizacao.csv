@@ -1,0 +1,5 @@
+base,normalização,ARI médio k-means
+Covertype,incremental,0.06669145084422784
+Covertype,global (StandardScaler),0.0696525995795234
+Sintética,incremental,0.4158622941972795
+Sintética,global (StandardScaler),0.4161099777707996
