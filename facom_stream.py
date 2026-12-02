@@ -34,7 +34,7 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 # Configuração do grupo (ALTERAR AQUI e em nenhum outro lugar)
 # ---------------------------------------------------------------------------
-CODIGO_GRUPO = "G5"          # código do grupo (preencher com o código oficial)
+CODIGO_GRUPO = "G5"           # código do grupo (preencher com o código oficial)
 SEMENTE = int(hashlib.sha256(CODIGO_GRUPO.encode()).hexdigest(), 16) % (2**31)
 
 N_MAX_REAL = 100_000          # nº de objetos da base real usados no stream

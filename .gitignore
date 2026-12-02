@@ -7,3 +7,5 @@ venv/
 Thumbs.db
 # cache do scikit-learn (Covertype baixado)
 scikit_learn_data/
+_to_delete/
+saidas_pipeline.zip
