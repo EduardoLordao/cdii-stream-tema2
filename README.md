@@ -18,7 +18,7 @@ STREAM? As propriedades teóricas do algoritmo se confirmam empiricamente?
 - **Código do grupo:** `G5`
 - **Impressão digital do stream:** base real = `8fbbcc21f4e710de` · base sintética = `2360df8bd29d3168`
   *(gerada pelo notebook, seção 7, e salva em `resultados/impressao_digital.json`)*
-- **Vídeo (8–10 min):** *(link do YouTube/Google Drive)*
+- **Vídeo (10 min):** [click here](https://drive.google.com/file/d/1cFeTJFL6sNgwxdKtdVUHpYXYvE5s4lG7/view?usp=sharing)
 
 ### Estrutura do repositório
 ```
